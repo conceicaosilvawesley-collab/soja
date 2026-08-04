@@ -5,7 +5,7 @@
 <head> <!-- cabeçalho da página-->
     <meta charset="UTF-8">
    
-    <title>Nome da Página</title> <!-- h1, h3, h3, h3, h4 indica o tamanho da letra -->
+    <title>Colheita do soj 2026</title> <!-- h1, h3, h3, h3, h4 indica o tamanho da letra -->
 
     <link rel="stylesheet" href="style.css">
    
@@ -17,7 +17,7 @@
 
 <body bgcolor="Turquoise"> <!-- corpo  da página -->
 
-    <h5 align="right">Colocar nome dos integrantes</h5>
+    <h5 align="right">Wesley Douglas conceição da Silva</h5>
 
     <h2 align="left"><b>conteúdo do dia</b></h2> <!-- título do contúdo -->
    
@@ -49,7 +49,7 @@
     <footer align="center"> <!-- rodapé da página -->
         <h5>colocar informações no rodapé... fonte, atualização....</h5>
        
-        <p><a href="https://www.instagram.com/seu-perfil">Acesse nossas redes sociais</a></p> <!-- usado para endereços em redes sociais -->
+        <p><a href="https://canva.link/u743lcstmiyvxyr</a></p> <!-- usado para endereços em redes sociais -->
     </footer> <!-- fecha rodapé -->
 
 </body> <!-- fecha corpo da página -->
